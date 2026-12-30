@@ -330,6 +330,7 @@ All kinds of online tools for design, from photo editors to wireframing, color g
 | [Animoto Video Maker](https://animoto.com/apps/online-video-maker)| Make videos online |
 | [RemoveBG](https://www.remove.bg/)| Remove image backgrounds |
 | [Photo Creator](https://photos.icons8.com/creator)| Create your own photos instead of searching for stock |
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Free browser-local two-photo casting-board PNG with branding; separate AI videos use paid credits. |
 | [Visme](https://www.visme.co/)| Create presentations, infographics and more |
 | [Infogram](https://infogram.com/)| Create infograms |
 | [ChartGo](https://www.chartgo.com/)| Create charts and graphs online |
